@@ -1,0 +1,18 @@
+{% extends 'app/base.html' %}
+
+{% block content %}
+    <h2>Resultados de la Búsqueda</h2>
+    <p>Buscaste: <strong>"{{ busqueda }}"</strong></p>
+
+    {% if libros %}
+        <ul>
+            {% for libro in libros %}
+                <li><strong>{{ libro.titulo }}</strong> - {{ libro.autor }} ({{ libro.anio_publicacion }})</li>
+            {% endfor %} </ul>
+    {% else %}
+        <p style="color: red;">No se encontraron libros con ese título.</p>
+    {% endif %}
+    
+    <br>
+    <a href="{% url 'buscar_libro' %}">🔙 Volver a buscar</a>
+{% endblock %}

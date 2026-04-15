@@ -1,0 +1,10 @@
+{% extends 'app/base.html' %}
+
+{% block content %}
+    <h2>📚 Añadir un Nuevo Libro</h2>
+    <p>Ingresa los detalles del libro para agregarlo al inventario.</p>
+    
+    <form action="" method="POST">
+        {% csrf_token %} {{ formulario.as_p }} <input type="submit" value="Guardar Libro">
+    </form>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends 'app/base.html' %}
+
+{% block content %}
+    <h2>🔍 Buscar un Libro</h2>
+    <p>Ingresa el título o parte del título del libro que deseas encontrar.</p>
+    
+    <form action="" method="GET">
+        {{ formulario.as_p }}
+        <input type="submit" value="Buscar">
+    </form>
+{% endblock %}
