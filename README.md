@@ -1,8 +1,8 @@
-# 📚 Gestor de Biblioteca - Pre-entrega #3
+# 📚 Gestor de Biblioteca - Pre-entrega CoderHouse #3
 
 Este es un proyecto web desarrollado con Django aplicando el patrón MVT (Model-View-Template). Permite la gestión básica de una biblioteca.
 
-## 🚀 Funcionalidades y Orden de Prueba
+## Funcionalidades y Orden de Prueba
 
 Para evaluar correctamente este proyecto, te sugiero seguir este orden:
 
