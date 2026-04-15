@@ -12,13 +12,13 @@ Para evaluar correctamente este proyecto, te sugiero seguir este orden:
 4. **Préstamos (`/registrar-prestamo/`)**: Formulario para insertar datos en el modelo `Prestamo`.
 5. **Buscador (`/buscar-libro/`)**: Formulario que utiliza el método GET para buscar un libro por su título (o parte de él) en la base de datos, arrojando resultados dinámicos.
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 * Python 3
 * Django
 * SQLite3 (Base de datos por defecto)
 * HTML5 / CSS3 (Integrado en templates)
 
-## ⚙️ Cómo ejecutar el proyecto
+## Cómo ejecutar el proyecto
 1. Activar el entorno virtual: `source venv/bin/activate` (Mac/Linux)
 2. Instalar dependencias (Django).
 3. Ejecutar el servidor: `python manage.py runserver`
